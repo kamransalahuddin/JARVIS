@@ -4,9 +4,9 @@
 
 ## Demo
 
-[![Play KODA demo](docs/media/koda-demo-play.svg)](docs/media/koda-demo.mp4)
+[![Play KODA demo](docs/media/koda-demo-play.svg)](https://cdn.jsdelivr.net/gh/kamransalahuddin/JARVIS@main/docs/media/koda-demo.mp4)
 
-[Watch the demo video (MP4)](docs/media/koda-demo.mp4)
+[Watch the demo](https://cdn.jsdelivr.net/gh/kamransalahuddin/JARVIS@main/docs/media/koda-demo.mp4) · [Download MP4](https://github.com/kamransalahuddin/JARVIS/raw/refs/heads/main/docs/media/koda-demo.mp4)
 
 ![The real KODA prototype: controller breadboard, two-servo camera mount, wiring, and strapped mounting plate](docs/media/koda-overview.jpg)
 
