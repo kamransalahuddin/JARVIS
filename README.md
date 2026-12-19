@@ -4,7 +4,7 @@
 
 ## Demo
 
-[![Watch KODA in action](docs/media/koda-demo-preview.jpg)](docs/media/koda-demo.mp4)
+[![Play KODA demo](docs/media/koda-demo-play.svg)](docs/media/koda-demo.mp4)
 
 [Watch the demo video (MP4)](docs/media/koda-demo.mp4)
 
