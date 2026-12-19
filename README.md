@@ -2,6 +2,12 @@
 
 **A personal robotics assistant that sees, listens, remembers, and responds.**
 
+## Demo
+
+[![Watch KODA in action](docs/media/koda-demo-preview.jpg)](docs/media/koda-demo.mp4)
+
+[Watch the demo video (MP4)](docs/media/koda-demo.mp4)
+
 ![The real KODA prototype: controller breadboard, two-servo camera mount, wiring, and strapped mounting plate](docs/media/koda-overview.jpg)
 
 [Watch the demo](#demo) · [Explore the 3D model](#3d-model) · [Hardware close-ups](#the-hardware) · [Get started](#running-the-project)
@@ -21,12 +27,6 @@ The real prototype brings together a camera on a pan-and-tilt servo mount, a bre
 | ![Close-up of the KODA camera, blue servos, triangular bracket, and servo arm](docs/media/koda-camera.jpg) | ![Close-up of the KODA controller board, breadboard, USB connection, and jumper wiring](docs/media/koda-controller.jpg) |
 
 These three photographs were selected from the original 34-image reference set to show the overall build and its two main assemblies.
-
-## Demo
-
-[![Watch KODA in action](docs/media/koda-demo-preview.jpg)](docs/media/koda-demo.mp4)
-
-[Watch the demo video (MP4)](docs/media/koda-demo.mp4)
 
 ## 3D model
 
